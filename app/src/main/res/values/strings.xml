@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Background Notifier</string>
+
+    <string name="status_on">Running. You can close the app now.</string>
+    <string name="status_off">Notifications are off.</string>
+    <string name="action_start">Start</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="error_permission_denied">Notification permission was denied. Allow notifications to use this app.</string>
+    <string name="error_blocked">Notifications are blocked for this app. Turn them on in Settings.</string>
+    <string name="error_start_failed">Android did not allow the background service to start. Please try again.</string>
+
+    <string name="channel_reminders">Reminders</string>
+    <string name="channel_service">Running status</string>
+    <string name="reminder_title">Hello!</string>
+    <string name="reminder_text">This is background notification #%1$d</string>
+    <string name="service_title">Notifier is running</string>
+    <string name="service_text">Tap to open the app</string>
+</resources>
