@@ -3,6 +3,15 @@
 Posts a local notification 5 seconds after Start and then every 30 seconds, also when
 the app is closed. Kotlin, Jetpack Compose, minSdk 26, targetSdk 36. No server or Firebase.
 
+## Install the APK
+[Download app-debug.apk](installable%20apk/app-debug.apk), open it on a phone running Android 8.0 or newer,
+and allow installs from unknown sources if asked.
+
+## Screenshots
+| 1 | 2 | 3 | 4 |
+|---|---|---|---|
+| <img src="screenshot/1.jpeg" width="200"> | <img src="screenshot/2.jpeg" width="200"> | <img src="screenshot/3.jpeg" width="200"> | <img src="screenshot/4.jpeg" width="200"> |
+
 ## Run
 - Android Studio: open this folder, let Gradle sync, run the `app` configuration.
 - Command line: `./gradlew assembleDebug` (JDK 17+, Android SDK 36). The APK is at
